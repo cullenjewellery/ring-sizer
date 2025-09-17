@@ -1,0 +1,20 @@
+{
+  "name": "ring-sizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tester.js",
+  "scripts": {
+    "test": "node tester.js run"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "serialport": "^13.0.0",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+  }
+}
